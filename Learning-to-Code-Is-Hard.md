@@ -13,6 +13,7 @@
     
 - **A practical approach to learning:** Starting with tutorials, even without full comprehension, can build familiarity. Over time, this leads to deeper understanding and proficiency.
     
+# Personal Notes
 
 This article underscores the importance of resilience and a growth mindset in the journey to becoming a proficient programmer.
 
