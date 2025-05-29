@@ -7,7 +7,7 @@ Welcome to my ongoing study journal covering:
 - Web Development Foundations
 
 ## Pages:
-- [[The Odin Project]]
+- [[Learning to Code Is Hard]]
 - [[Web Developers]]
 - [[Security+ Prep Notes]]
 - [[Article Reads]]
