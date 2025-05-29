@@ -8,6 +8,6 @@ Welcome to my ongoing study journal covering:
 
 ## Pages:
 - [[Learning to Code Is Hard]]
-- [[Web Developers]]
+- [[Odin Project Overview]]
 - [[Security+ Prep Notes]]
 - [[Article Reads]]
