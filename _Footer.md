@@ -10,4 +10,4 @@ Welcome to my ongoing study journal covering:
 - [[Learning to Code Is Hard]]
 - [[Odin Project Overview]]
 - [[Security Plus Prep]]
-- [[Article Reads]]
+- [[What Web Developers Do]]
