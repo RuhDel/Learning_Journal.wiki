@@ -9,5 +9,5 @@ Welcome to my ongoing study journal covering:
 ## Pages:
 - [[Learning to Code Is Hard]]
 - [[Odin Project Overview]]
-- [[Security+ Prep Notes]]
+- [[Security+ Prep]]
 - [[Article Reads]]
