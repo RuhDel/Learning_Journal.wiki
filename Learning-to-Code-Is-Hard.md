@@ -1,5 +1,5 @@
 
-**Key Takeaways:**
+# Key Takeaways:
 
 - **Learning to code is inherently challenging:** Despite the abundance of resources promising quick and easy learning, the process is often frustrating and messy.
     
