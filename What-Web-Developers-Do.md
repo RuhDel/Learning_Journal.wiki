@@ -10,7 +10,7 @@ The **front end** is the stuff you see on the website in your browser, including
 
 The **back end** refers to the guts of the application, which live on the server. The back end stores and serves program data to ensure that the front end has what it needs. This process can be complicated when a website has millions of users. They use programming languages like **Java**, **Python**, **Ruby**, and **JavaScript** to work with data.
 
-**Full-stack developers** are comfy working with both the front and back end. The [[Odin Project]] focuses on teaching full-stack development, covering all aspects of web dev.
+**Full-stack developers** are comfy working with both the front and back end. The Odin Project focuses on teaching full-stack development, covering all aspects of web dev.
 
 # Types of careers
 
