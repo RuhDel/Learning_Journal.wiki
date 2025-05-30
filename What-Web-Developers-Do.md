@@ -42,6 +42,6 @@ Learning to code can be very rewarding but can be very difficult and frustrating
 - A problem-solving mind
 - Persistence in the face of setbacks
 
-Don't imagine this will be easy, but rather take the challenge and accept the hardships that will come as you will learn to persevere. [[Don't Believe Anyone Who Told You Coding is Easy!]] 
+Don't imagine this will be easy, but rather take the challenge and accept the hardships that will come as you will learn to persevere. [[What Web Developers Do]] 
 
 The web dev industry has a long history of successful devs with varying backgrounds, so people tend to care more about **what** you built rather than how you got there.
