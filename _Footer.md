@@ -11,3 +11,4 @@ Welcome to my ongoing study journal covering:
 - [[Odin Project Overview]]
 - [[Security Plus Prep]]
 - [[What Web Developers Do]]
+- [[Python Re-learning Process]]
