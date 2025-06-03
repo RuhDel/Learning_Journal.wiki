@@ -1,6 +1,6 @@
 # Ai Agents by Sloth Bytes
-## What are AI Agents?
-### Sloth's definition
+## 🤖 What are AI Agents?
+### 🦥 Sloth's definition
 Agents are AI that reason, plan and act in a **continuous loop on it's own** until the agent either completes its task or encounters an error.
 
 ### OpenAI's Definition
