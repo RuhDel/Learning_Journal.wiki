@@ -7,8 +7,10 @@ Welcome to my ongoing study journal covering:
 - Web Development Foundations
 
 ## Pages:
+- [[Articles]]
 - [[Learning to Code Is Hard]]
 - [[Odin Project Overview]]
+- [[Python Re‐learning Process]]
 - [[Security Plus Prep]]
 - [[What Web Developers Do]]
-- [[Python Re‐learning Process]]
+
