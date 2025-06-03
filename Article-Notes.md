@@ -57,7 +57,7 @@ These are like digital assistants with initiative. They can decide what to do an
    * Maintains memory of what it has learned and accomplished
    * Like having a proactive assistant who understands your goals and figures out how to achieve them on their own 
 
-# [My AI Skeptic Friends Are All Nuts by Fly Blog](https://fly.io/blog/youre-all-nuts/?utm_source=slothbytes.beehiiv.com&utm_medium=newsletter&utm_campaign=what-is-memory-and-why-does-it-leak&_bhlid=948262ec404c9c56abf75a93bf953dbed4924f7e)
+# [My AI Skeptic Friends Are All Nuts by Thomas Ptacek](https://fly.io/blog/youre-all-nuts/?utm_source=slothbytes.beehiiv.com&utm_medium=newsletter&utm_campaign=what-is-memory-and-why-does-it-leak&_bhlid=948262ec404c9c56abf75a93bf953dbed4924f7e)
 ## Level Setting 
 People coding with LLMs today use agents. Agents get to poke around your codebase on their own. They author files directly. They run tools. They compile code, run tests, and iterate on the results. They also:
 
