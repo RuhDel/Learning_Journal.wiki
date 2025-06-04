@@ -7,10 +7,11 @@ Welcome to my structured study wiki, documenting everything I’m learning.
 - [[Article Notes]]
 - [[Learning to Code Is Hard]]
 - [[Odin Project Overview]]
+- [[Python Re‐learning Process]]
 - [[Security Plus Prep]]
 - [[TryHackMe]]
 - [[What Web Developers Do]]
-- [[Python Re‐learning Process]]
+
 
 ---
 🧠 These notes reflect my weekly learning in programming, cybersecurity, and certification.
