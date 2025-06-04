@@ -9,6 +9,7 @@ Welcome to my structured study wiki, documenting everything I’m learning.
 - [[Odin Project Overview]]
 - [[What Web Developers Do]]
 - [[Security Plus Prep]]
+- [[TryHackMe]]
 - [[Python Re‐learning Process]]
 
 ---
