@@ -53,10 +53,15 @@ A **Security Operations Center (SOC)** is a team of cyber security professionals
 
 Security operations cover various tasks to ensure protection; one such task is threat intelligence. 
 
+<img src="https://github.com/user-attachments/assets/0a7271af-01a1-465a-ae1f-30456208a03f" width="826.5" height="482.84">
+
+
 ### Threat Intelligence
 _Intelligence_ refers to information you gather about actual and potential enemies. A _threat_ is any action that can disrupt or adversely affect a system. Threat intelligence collects information to help the company better prepare against potential adversaries. The purpose would be to achieve a _threat-informed_ defense. 
 
 Different companies have different adversaries. Some adversaries might seek to steal customer data from a mobile operator; however, other adversaries are interested in halting the production in a petroleum refinery. Example adversaries include a nation-state cyber army working for political reasons and a ransomware group acting for financial purposes. Based on the company (target), we can expect adversaries. 
+
+<img src="https://github.com/user-attachments/assets/a012fa44-2be9-4fc0-95d1-4d6847a0c236" width="551" height="534.16">
 
 Intelligence needs data. Data has to be collected, processed, and analyzed. Data is collected from local sources such as network logs and public sources such as forums. Data processing arranges it into a format suitable for analysis. The analysis phase seeks to find more information about the attackers and their motives; moreover, it aims to create a list of recommendations and actionable steps.
 
@@ -88,3 +93,36 @@ The four major phases of the incident response process are:
 
 4. Post-Incident Activity: After a successful recovery, a report is produced, and the lesson learned is shared to prevent similar future incidents.
 
+<img src="https://github.com/user-attachments/assets/188d2b81-f898-4251-83d4-0609381c01f1" width="991.8" height="432.38">
+
+### Malware Analysis 
+Malware stands for malicious software. _Software_ refers to programs, documents, and files you can save on a disk or send over the network. Malware includes many types, such as: 
+
+* A **virus** is a piece of code (part of a program) that attaches itself to a program. It is designed to spread from one computer to another and works by altering, overwriting, and deleting files once it infects a computer. The result ranges from the computer becoming slow to unusable.
+
+* **Trojan Horse** is a program that shows one desirable function but hides a malicious function underneath. For example, a victim might download a video player from a shady website that gives the attacker complete control over their system.
+
+* **Ransomware** is a malicious program that encrypts the user’s files. Encryption makes the files unreadable without knowing the encryption password. The attacker offers the user the encryption password if the user is willing to pay a “ransom.”
+
+<img src="https://github.com/user-attachments/assets/10a5e18b-d47a-4a29-ba0c-d68db0930e49" width="559" height="377.19">
+
+Malware analysis aims to learn about such malicious programs using various means: 
+* **Static analysis** works by inspecting the malicious program without running it. This usually requires solid knowledge of assembly language (the processor’s instruction set, i.e., the computer’s fundamental instructions).
+
+* **Dynamic analysis** works by running the malware in a controlled environment and monitoring its activities. It lets you observe how the malware behaves when running.
+
+### The Scenario
+Let us pretend you are a Security Operations Center (SOC) analyst responsible for protecting a bank. This bank's SOC uses a Security Information and Event Management (SIEM) tool, which gathers security-related information and events from various sources and presents them in one dashboard. If the SIEM finds something suspicious, an alert will be generated.
+
+<img src="https://github.com/user-attachments/assets/8fd97bc0-be7d-40b1-b102-a2ffaaf9ff2d" width="382.5" height="200.97">
+
+Not all alerts are malicious, however. It is up to the analyst to use their expertise in cyber security to investigate which ones are harmful.
+
+For example, you may encounter an alert where a user has failed multiple login attempts. While suspicious, this kind of thing happens, especially if the user has forgotten their password and continues to try to log in. 
+
+Additionally, there might be alerts related to connections from unknown IP addresses. An IP address is like a home address for your computer on the Internet—it tells other computers where to send the information you request. When these addresses are unknown, it could mean that someone new is trying to connect or someone is attempting unauthorized access.
+
+### Simulating a SIEM Notes 
+* There are websites on the Internet that allow you to check the reputation of an IP address to see whether it's malicious or suspicious.
+
+* There are many open-source databases out there, like AbuseIPDB, and Cisco Talos Intelligence, where you can perform a reputation and location check for the IP address. Most security analysts use these tools to aid them with alert investigations. You can also make the Internet safer by reporting the malicious IPs, for example, on AbuseIPDB.
